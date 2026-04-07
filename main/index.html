@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>INM320 SBB FrontEnd Framework</title>
+        
+        <!-- Bootstrap CDN --- I used the SCSS
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous"> -->
+
+        <!-- My stylesheet -->
+        <link rel="stylesheet" href="./assets/css/main.css">
+    </head>
+
+    <body>
+        <!-- mobile Sidebar -->
+        <aside class="offcanvas offcanvas-start " id="mobileSidebar">
+            <!-- Close button -->
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+
+            <div class="p-3">
+                <ul class="nav flex-column gap-2">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">
+                            <img class="sidebar-icon" src="./assets/images/Overview.png" alt="Overview page">
+                            Overview
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">
+                            <img class="sidebar-icon" src="./assets/images/tickets.png" alt="Tickets page">
+                            Tickets
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">
+                            <img class="sidebar-icon" src="./assets/images/ideas.png" alt="Ideas page">
+                            Ideas
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">
+                            <img class="sidebar-icon" src="./assets/images/contacts.png" alt="Contacts page">
+                            Contacts
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">
+                            <img class="sidebar-icon" src="./assets/images/agents.png" alt="Agents page">
+                            Agents
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">
+                            <img class="sidebar-icon" src="./assets/images/articles.png" alt="Articles page">
+                            Articles
+                        </a>
+                    </li>
+                    <li class="border-top opacity-50 py-3"></li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">
+                            <img class="sidebar-icon" src="./assets/images/settings.png" alt="Settings page">
+                            Settings
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">
+                            <img class="sidebar-icon" src="./assets/images/subscription.png" alt="Subscription page">
+                            Subscription
+                        </a>
+                    </li>
+
+                </ul>
+            </div>
+        </aside>
+
+
+        <!-- desktop -side-bar -->
+        <aside class="sidebar">
+            <div class="d-none d-lg-block col-lg-2 position-fixed h-100 flex-column" id="side-bar">
+                <div id="brand">
+                    <img id="brandLogo" src="./assets/images/logo.png" alt="Dashboard kit logo" aria-hidden="true">
+                    <img id="brandText" src="./assets/images/Dashboard Kit.png" alt="Dashboard kit" aria-hidden="true">
+                </div>
+                <!-- side-bar button-->
+                <ul class="nav flex-column gap-2 p-1 ">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">
+                            <img class="sidebar-icon" src="./assets/images/Overview.png" alt="Overview page">
+                            Overview
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">
+                            <img class="sidebar-icon" src="./assets/images/tickets.png" alt="Tickets page">
+                            Tickets
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">
+                            <img class="sidebar-icon" src="./assets/images/ideas.png" alt="Ideas page">
+                            Ideas
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">
+                            <img class="sidebar-icon" src="./assets/images/contacts.png" alt="Contacts page">
+                            Contacts
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">
+                            <img class="sidebar-icon" src="./assets/images/agents.png" alt="Agents page">
+                            Agents
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">
+                            <img class="sidebar-icon" src="./assets/images/articles.png" alt="Articles page">
+                            Articles
+                        </a>
+                    </li>
+                    <li class="border-top opacity-50 py-3"></li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">
+                            <img class="sidebar-icon" src="./assets/images/settings.png" alt="Settings page">
+                            Settings
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">
+                            <img class="sidebar-icon" src="./assets/images/subscription.png" alt="Subscription page">
+                            Subscription
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </aside>
+
+        <!-- Mobile Header -->
+        <header class="mobile-header navbar-dark d-lg-none d-flex justify-content-between align-items-center px-3 py-3">
+            <!-- Hamburger -->
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="offcanvas"
+                data-bs-target="#mobileSidebar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <!--  Logo -->
+            <div class="d-flex align-items-center gap-2">
+                <img id="brandLogo" src="./assets/images/logo.png" alt="Dashboard kit logo" aria-hidden="true">
+                <img id="brandText" src="./assets/images/Dashboard Kit.png" alt="Dashboard kit" aria-hidden="true">
+            </div>
+        </header>
+
+        <!-- main section -->
+        <main class="col-12 col-lg-10 offset-lg-2 container-fluid py-4 main-section">
+            <!-- Desktop header -->
+            <header class="d-flex justify-content-between mb-4 text-center">
+                <div class="container-fluid  d-flex justify-content-between">
+                    <h3 class="m-0 px-4">Overview</h3>
+                    <div class="btn-toolbar">
+                        <div class="btn-group d-flex align-items-center me-4">
+                            <button type="button">
+                                <img src="./assets/images/search.png" alt="search button">
+                            </button>
+                            <button type="button">
+                                <img src="./assets/images/notifications.png" alt="notification button">
+                            </button>
+                        </div>
+                        <div class="profile d-flex align-items-center gap-4 border-start ps-3">
+                            <p>Jones Ferdinand</p>
+                            <img class="avatar rounded-circle" id="user-img" src="./assets/images/Group 2.png"
+                                alt="user photo">
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Top Card-->
+            <section class="container px-5 text-center ">
+
+                <div class="row g-3 mb-4" id="topCards">
+                    <!-- JS will generate top cards -->
+                </div>
+
+            </section>
+            <!-- chart -->
+            <section class="row g-3 py-2 px-5 m-5 mb-3" id="todaysTrend">
+                <!-- chart left -->
+                <div class="col-12 col-lg-8 chart-left py-2">
+                    <h3>Today’s trends</h3>
+                    <small class="text-muted">as of 25 May 2019, 09:41 PM</small>
+                    <div>
+                        <canvas class="chart-placeholder" id="myChart"></canvas>
+                    </div>
+                </div>
+                <!-- chart-right -->
+                <div class="col-12 col-lg-4 mb-4 px-0">
+                    <div class="stats-box">
+                        <div class="row g-3" id="statsList">
+                            <!-- JS will populate stats list-->
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- bottom Panels -->
+            <div class="row panel m-4 px-2">
+                <!-- unresolved tickets -->
+                <section class="col-12 col-lg-6">
+                    <div class="panel-box unresolved-tickets" id="infoCards">
+
+                        <div class="panel-header d-flex justify-content-between align-items-start ">
+                            <div>
+                                <h5 class="mb-1">Unresolved tickets</h5>
+                                <p class="row-item">Group: <span id="group-name">Support</span></p>
+                            </div>
+                            <a href="#" class="view-link">View details</a>
+                        </div>
+
+                        <div id="unresolvedList">
+                            <!-- JS will populate unresolved tickets -->
+                        </div>
+
+                    </div>
+                </section>
+
+
+                <!-- task section -->
+                <section class="col-12 col-lg-6">
+                    <div class="panel-box tasks-box">
+                        <div class="panel-header d-flex justify-content-between align-items-start">
+                            <div>
+                                <h5 class="mb-1">Tasks</h5>
+                                <p>Today</p>
+                            </div>
+                            <a href="#" class="view-link">View all</a>
+                        </div>
+
+                        <!-- Add Task Input -->
+                        <div class="add-task d-flex justify-content-between align-items-center mb-1">
+                            <input type="text" id="newTask" placeholder="Create new task" class="form-control">
+                            <div class="dropdown ms-2">
+                                <button class="btn dropdown-toggle btn-light" type="button" id="dropdownMenu2"
+                                    data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">＋</button>
+                                <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton">
+                                    <li>
+                                        <a class="dropdown-item" data-tag="urgent">URGENT</a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" data-tag="new">NEW</a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" data-tag="default">DEFAULT</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Existing tasks with badges!  -->
+
+                        <div id="taskList">
+                            <!-- JS will populate existing tasks -->
+                        </div>
+
+                    </div>
+                </section>
+            </div>
+        </main>
+
+
+
+        <!-- Bootstrap CDN -->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+        <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+        <script src="./assets/js/main.js"></script>
+
+    </body>
+
+</html>

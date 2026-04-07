@@ -1,0 +1,84 @@
+{
+  "unresolvedList": [
+        {
+        "label": "Waiting on Feature Request",
+        "value": 4238
+        },
+        {
+        "label": "Awaiting Customer Response",
+        "value": 1005
+        },
+        {
+        "label": "Awaiting Developer Fix",
+        "value": 914
+        },
+        {
+        "label": "Pending",
+        "value": 281
+        }
+    ],
+
+    
+    "tasks": [
+        {
+        "text": "Finish ticket update",
+        "tag": "urgent"
+        },
+        {
+        "text": "Create new ticket example",
+        "tag": "new"
+        },
+        {
+        "text": "Update ticket report",
+        "tag": "default"
+        }
+    ],
+
+
+    "topCards": [
+        { 
+        "title": "Unresolved", 
+        "value": 60 
+        },
+        { 
+        "title": "Overdue", 
+        "value": 16 
+        },
+        { 
+        "title": "Open", 
+        "value": 43 
+        },
+        { 
+        "title": "On hold", 
+        "value": 64 
+        }
+    ],
+
+    
+    "stats": [
+        { 
+        "label": "Resolved", 
+        "value": "449" 
+        },
+        { 
+        "label": "Received", 
+        "value": "426" 
+        },
+        { 
+        "label": "Average first response time", 
+        "value": "33 m" 
+        },
+        { 
+        "label": "Average response time",
+        "value": "3h 8m" 
+        },
+        { 
+        "label": "Resolution within SLA",
+        "value": "94%"
+        }
+    ]
+
+
+
+
+}

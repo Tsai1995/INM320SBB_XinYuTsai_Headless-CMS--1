@@ -1,0 +1,31 @@
+{
+  "name": "inm320sbb_xinyutsai_frontend-framework",
+  "version": "1.0.0",
+  "scripts": {
+    "server": "lite-server --baseDir=\"main\"",
+    "watch": "sass --watch src/scss:main/assets/css",
+    "start": "concurrently \"npm run watch\" \"npm run server\""
+  },
+  "author": "Sandy Tsai",
+  "license": "private",
+  "private": true,
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "lite-server": "^2.6.1",
+    "sass": "^1.98.0"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.8"
+  },
+  "main": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Tsai1995/XinYu_Tsai_INM320SBB_Frontend.git"
+  },
+  "keywords": [],
+  "bugs": {
+    "url": "https://github.com/Tsai1995/XinYu_Tsai_INM320SBB_Frontend/issues"
+  },
+  "homepage": "https://github.com/Tsai1995/XinYu_Tsai_INM320SBB_Frontend#readme",
+  "description": ""
+}
